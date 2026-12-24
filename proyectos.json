@@ -1,0 +1,66 @@
+{
+  "destacados": [
+    {
+      "nombre": "Mando Fácil",
+      "plataforma": "Android",
+      "resumen": "Conectás un mando al celular y sus botones pasan a ser toques y gestos en la pantalla. Así también jugás a los juegos que no reconocen el mando.",
+      "url": "https://github.com/ulises47123/mando-facil",
+      "boton": "Ver en GitHub",
+      "color": "rosa",
+      "dibujo": "mando"
+    },
+    {
+      "nombre": "La Boticaria",
+      "plataforma": "Android",
+      "resumen": "Un bot de WhatsApp que corre en tu propio celular: stickers, descargas, música e IA.",
+      "url": "https://ulises47123.github.io/la-boticaria-web/",
+      "boton": "Ver página",
+      "color": "celeste",
+      "capturas": [
+        { "archivo": "img/boticaria-comandos.webp", "texto": "Panel de la app: estado del bot y reacciones" },
+        { "archivo": "img/boticaria-juegos.webp", "texto": "Panel de la app: juegos y economía" }
+      ]
+    },
+    {
+      "nombre": "Calcar",
+      "plataforma": "Android",
+      "resumen": "La cámara de fondo y una imagen de tu galería encima, para calcarla en papel.",
+      "url": "",
+      "url_cuando_se_publique": "https://github.com/ulises47123/calcar",
+      "boton": "Ver en GitHub",
+      "color": "lila",
+      "dibujo": "calcar"
+    }
+  ],
+  "grupos": [
+    {
+      "titulo": "Android",
+      "proyectos": [
+        { "nombre": "Mesa de Juegos", "plataforma": "Android", "resumen": "25 juegos para dos, con chat y música, por Wi‑Fi o Bluetooth. Sin internet ni publicidad.", "url": "https://github.com/ulises47123/app-mesa-juegos" },
+        { "nombre": "NAS Drive", "plataforma": "Android", "resumen": "Para ver, subir y bajar archivos de un NAS o de una carpeta compartida de Windows.", "url": "https://github.com/ulises47123/app-nas-drive" },
+        { "nombre": "Face", "plataforma": "Android", "resumen": "Visor muy liviano de Facebook para celulares con poca memoria. No es de Meta.", "url": "https://github.com/ulises47123/app-social-liviana/releases/latest", "boton": "Descargar" },
+        { "nombre": "Racha y Límites", "plataforma": "Android", "resumen": "Mantiene la racha de TikTok y limita el tiempo de cada app. Usa Shizuku.", "url": "https://github.com/ulises47123/app-racha-limites" },
+        { "nombre": "Soledad", "plataforma": "Android", "resumen": "Responde WhatsApp con IA, solo a los contactos que elegís.", "url": "https://github.com/ulises47123/soledad" },
+        { "nombre": "Proyector", "plataforma": "Android", "resumen": "Duplica la pantalla del celular en proyectores HiChip por USB.", "url": "https://github.com/ulises47123/app-proyector" },
+        { "nombre": "Maquinita", "plataforma": "TV box Android", "resumen": "Inicio, reproductor y espejo del celular para un TV box MX10. Probado solo en ese equipo.", "url": "https://github.com/ulises47123/maquinita-tvbox/releases/latest", "boton": "Descargar" },
+        { "nombre": "Termux personalizado", "plataforma": "Android", "resumen": "Deja Termux con temas, banner y programas con un solo comando.", "url": "https://github.com/ulises47123/termux-personalizado" }
+      ]
+    },
+    {
+      "titulo": "PC",
+      "proyectos": [
+        { "nombre": "Emisor AAC", "plataforma": "Windows 10", "resumen": "Para usar auriculares Bluetooth en AAC desde la compu.", "url": "https://github.com/ulises47123/emisor-aac-windows/releases/latest", "boton": "Descargar" },
+        { "nombre": "RTXJuegos", "plataforma": "PC", "resumen": "La pantalla y el sonido del celular en la PC, para jugar.", "url": "https://github.com/ulises47123/espejo-celular-juegos" }
+      ]
+    },
+    {
+      "titulo": "Para estudiar",
+      "proyectos": [
+        { "nombre": "IngeCalc", "plataforma": "Android", "resumen": "Resuelve y corrige matemática de ingeniería paso a paso, sin internet.", "url": "https://github.com/ulises47123/app-ingecalc" },
+        { "nombre": "Campus IES N°5", "plataforma": "Android", "resumen": "Materias, tareas, notas y avisos del campus. No es la app oficial.", "url": "https://ulises47123.github.io/campus-ies5-app/", "boton": "Ver página" },
+        { "nombre": "Puerto Query", "plataforma": "PC", "resumen": "Un juego para aprender SQL escribiendo consultas de verdad.", "url": "https://github.com/ulises47123/juego-sql-mariadb" },
+        { "nombre": "Transcriptor de clases", "plataforma": "PC", "resumen": "Pasa grabaciones de clases a texto, sin subirlas a internet.", "url": "https://github.com/ulises47123/transcriptor-clases" }
+      ]
+    }
+  ]
+}
