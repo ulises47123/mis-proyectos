@@ -1,6 +1,15 @@
 {
   "destacados": [
     {
+      "nombre": "x-max",
+      "plataforma": "Android 8 o más",
+      "resumen": "Pasá un dibujo del celular a una hoja, sin reglas. Hacés 4 estrellas y el dibujo queda quieto sobre el papel para repasarlo con el lápiz.",
+      "url": "https://github.com/ulises47123/x-max/releases/latest",
+      "boton": "Descargar",
+      "color": "celeste",
+      "dibujo": "xmax"
+    },
+    {
       "nombre": "Mando Fácil",
       "plataforma": "Android",
       "resumen": "Conectás un mando al celular y sus botones pasan a ser toques y gestos en la pantalla. Así también jugás a los juegos que no reconocen el mando.",
@@ -15,7 +24,7 @@
       "resumen": "Un bot de WhatsApp que corre en tu propio celular: stickers, descargas, música e IA.",
       "url": "https://ulises47123.github.io/la-boticaria-web/",
       "boton": "Ver página",
-      "color": "celeste",
+      "color": "lila",
       "capturas": [
         {
           "archivo": "img/boticaria-comandos.webp",
@@ -33,7 +42,7 @@
       "resumen": "La cámara de fondo y una imagen de tu galería encima, para calcarla en papel.",
       "url": "https://github.com/ulises47123/calcar",
       "boton": "Ver en GitHub",
-      "color": "lila",
+      "color": "rosa",
       "dibujo": "calcar"
     }
   ],

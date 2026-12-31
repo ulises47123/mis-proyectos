@@ -31,6 +31,16 @@ DIBUJOS = {
         '<circle cx="250" cy="55" r="6" fill="currentColor"/><circle cx="250" cy="55" r="15" opacity=".55"/>'
         '<circle cx="284" cy="72" r="7" opacity=".55"/></svg>'
     ),
+    # Hoja con una estrella en cada esquina y un gato que va de punteado a línea llena, visto por el celular.
+    "xmax": (
+        '<svg class="dibujo" viewBox="0 0 320 112" fill="none" stroke="currentColor" stroke-width="2" '
+        'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<rect x="72" y="4" width="176" height="104" rx="13"/><path d="M96 14L226 8 230 98 92 104z" opacity=".45"/>'
+        '<path d="M108 30l5-13 5 13-12-8h14zM207 26l5-13 5 13-12-8h14zM105 96l5-13 5 13-12-8h14zM211 92l5-13 5 13-12-8h14z"/>'
+        '<path class="punteada" d="M145 52c-3-11-3-20-1-28 5 2 9 5 12 9h12c3-4 7-7 12-9 2 8 2 17-1 28"/>'
+        '<path stroke-width="3" d="M145 52c0 12 8 18 17 18s17-6 17-18M151 71c-6 8-8 18-6 26h34c2-8 0-18-6-26"/>'
+        '<path stroke-width="3" d="M151 47c1-4 5-4 6 0M167 47c1-4 5-4 6 0M159 56h6l-3 3z"/></svg>'
+    ),
     # Una estrella punteada que se está pasando a línea llena con un lápiz.
     "calcar": (
         '<svg class="dibujo" viewBox="0 0 320 112" fill="none" stroke="currentColor" stroke-width="2" '
