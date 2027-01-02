@@ -6,6 +6,7 @@ Para agregar o cambiar un proyecto: editar proyectos.json y correr
 "destacados" son los grandes de arriba; "grupos" es la lista compacta.
 Sin "url" se muestra "Código todavía no publicado".
 "boton" es opcional (por defecto "Ver en GitHub").
+En "capturas", "ancho" y "alto" son opcionales (320 x 566) y "ancha": true ocupa toda la fila.
 """
 import json
 from html import escape
@@ -56,6 +57,9 @@ FLECHA = ('<svg class="flecha" viewBox="0 0 16 16" fill="none" stroke="currentCo
           'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11l6-6M5.5 5H11v5.5"/></svg>')
 
 
+ANCHA = ' class="ancha"'
+
+
 def enlace(p, clase):
     if not p.get("url"):
         return '<p class="pendiente">Código todavía no publicado</p>'
@@ -67,7 +71,8 @@ def destacado(p):
     extra = DIBUJOS.get(p.get("dibujo"), "")
     if p.get("capturas"):
         fotos = "".join(
-            f'<img src="{escape(c["archivo"])}" alt="{escape(c["texto"])}" width="320" height="566" loading="lazy" decoding="async">'
+            f'<img{ANCHA if c.get("ancha") else ""} src="{escape(c["archivo"])}" alt="{escape(c["texto"])}" '
+            f'width="{c.get("ancho", 320)}" height="{c.get("alto", 566)}" loading="lazy" decoding="async">'
             for c in p["capturas"])
         extra = f'<div class="capturas">{fotos}</div>'
     return f'''<article class="destacado {escape(p.get("color", "rosa"))}">

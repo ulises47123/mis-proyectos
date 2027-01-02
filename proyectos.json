@@ -1,6 +1,35 @@
 {
   "destacados": [
     {
+      "nombre": "Trazo",
+      "plataforma": "Windows 10 o más, 64 y 32 bits",
+      "resumen": "Programa de dibujo para tableta gráfica: pinceles con textura, capas, trazos vectoriales y viñetas de historieta. Funciona sin internet.",
+      "url": "https://github.com/ulises47123/trazo/releases/latest",
+      "boton": "Descargar",
+      "color": "lila",
+      "capturas": [
+        {
+          "archivo": "img/trazo-paisaje.webp",
+          "texto": "Trazo con un paisaje de montañas de colores, una capilla y un río, pintado en capas",
+          "ancho": 1366,
+          "alto": 705,
+          "ancha": true
+        },
+        {
+          "archivo": "img/trazo-paneles.webp",
+          "texto": "Paneles de herramientas, capas, color y pinceles",
+          "ancho": 496,
+          "alto": 626
+        },
+        {
+          "archivo": "img/trazo-vinetas.webp",
+          "texto": "Hoja dividida en cuatro viñetas de historieta",
+          "ancho": 496,
+          "alto": 626
+        }
+      ]
+    },
+    {
       "nombre": "x-max",
       "plataforma": "Android 8 o más",
       "resumen": "Pasá un dibujo del celular a una hoja, sin reglas. Hacés 4 estrellas y el dibujo queda quieto sobre el papel para repasarlo con el lápiz.",
